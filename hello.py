@@ -1,2 +1,5 @@
 name = input("what is your name?")
-print(f"Hello, {name}")
+if name == "Arseniy":
+  print(f"Go away, {name}!")
+else:
+  print(f"Hello, {name}")
